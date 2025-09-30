@@ -1,0 +1,194 @@
+@import 'antd/dist/reset.css';
+
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+.app-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  color: #FFD700;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+
+/* Custom scrollbar for chat */
+.chat-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.chat-container::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+
+.chat-container::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Timer animation */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse {
+  animation: pulse 1s infinite;
+}
+
+/* Custom button styles */
+.ant-btn-primary {
+  background: #1890ff;
+  border-color: #1890ff;
+}
+
+.ant-btn-primary:hover {
+  background: #40a9ff;
+  border-color: #40a9ff;
+}
+
+/* Card hover effects */
+.ant-card {
+  transition: box-shadow 0.3s ease;
+}
+
+.ant-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Progress bar animations */
+.ant-progress-line-trail {
+  transition: all 0.3s ease;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .ant-tabs-nav {
+    margin: 0 -16px;
+    padding: 0 16px;
+  }
+  
+  .chat-container {
+    max-height: 60vh;
+  }
+}
+
+/* Loading spinner overlay */
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Custom timeline styles */
+.ant-timeline-item-content {
+  margin-left: 20px;
+}
+
+/* Enhanced table styles */
+.ant-table-tbody > tr:hover > td {
+  background-color: #f5f5f5 !important;
+}
+
+.ant-table-thead > tr > th {
+  background-color: #fafafa;
+  font-weight: 600;
+}
+
+/* Modal enhancements */
+.candidate-detail-modal .ant-modal-content {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Tag enhancements */
+.ant-tag {
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+/* Upload drag area */
+.ant-upload-drag {
+  border: 2px dashed #d9d9d9;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.ant-upload-drag:hover {
+  border-color: #1890ff;
+  background-color: #fafafa;
+}
+
+.ant-upload-drag.ant-upload-drag-hover {
+  border-color: #1890ff;
+  background-color: #f0f9ff;
+}
+
+/* Chat typography scaling */
+.chat-q {
+  font-size: 1rem;
+}
+.chat-a {
+  font-size: 1rem;
+}
+.chat-fb {
+  font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+  .chat-q {
+    font-size: 1.05rem;
+  }
+  .chat-a {
+    font-size: 1.05rem;
+  }
+  .chat-fb {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .chat-q {
+    font-size: 1.1rem;
+  }
+  .chat-a {
+    font-size: 1.1rem;
+  }
+  .chat-fb {
+    font-size: 1.05rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .chat-q {
+    font-size: 1.2rem;
+  }
+  .chat-a {
+    font-size: 1.2rem;
+  }
+  .chat-fb {
+    font-size: 1.1rem;
+  }
+}
