@@ -25,8 +25,8 @@ A comprehensive single-page React application that serves as an AI-powered inter
 - **Frontend**: React 18 + Vite
 - **State Management**: Redux Toolkit + redux-persist
 - **UI Library**: Ant Design
-- **AI Integration**: Google Gemini API
-- **File Processing**: PDF.js for resume parsing
+- **AI Integration**: Google Gemini API,Llama-3
+- **File Processing**: python backend
 - **Styling**: CSS3 + Ant Design components
 
 ## 📦 Installation
@@ -63,6 +63,14 @@ A comprehensive single-page React application that serves as an AI-powered inter
 2. Sign in with your Google account
 3. Create a new API key
 4. Copy the key to your `.env` file
+
+## 🔑 Getting a Gemini API Key
+
+1. Visit [Groq](https://console.groq.com/keys)
+2. Sign in with your  account
+3. Create a new API key
+4. Copy the key to your `.env` file
+
 
 ## 🏗 Project Structure
 
